@@ -1,0 +1,112 @@
+[
+  {
+    "questionNo": 1,
+    "question": "What is the main purpose of a notice?",
+    "options": [
+      "To tell a long story",
+      "To formally announce important information in a short way",
+      "To write personal letters",
+      "To draw pictures"
+    ],
+    "correct": 1
+  },
+  {
+    "questionNo": 2,
+    "question": "Which of these is not a part of a notice?",
+    "options": [
+      "Date",
+      "Signature",
+      "Fictional story",
+      "Heading"
+    ],
+    "correct": 2
+  },
+  {
+    "questionNo": 3,
+    "question": "Where are notices usually displayed?",
+    "options": [
+      "On public noticeboards",
+      "In personal diaries",
+      "Inside storybooks",
+      "On social media only"
+    ],
+    "correct": 0
+  },
+  {
+    "questionNo": 4,
+    "question": "Which of these should be avoided in notice writing?",
+    "options": [
+      "Short sentences",
+      "Unnecessary details",
+      "Clear instructions",
+      "Proper date"
+    ],
+    "correct": 1
+  },
+  {
+    "questionNo": 5,
+    "question": "What is the correct order of a notice format?",
+    "options": [
+      "Body → Date → Heading → Signature",
+      "Heading → Date → Body → Signature",
+      "Signature → Body → Date → Heading",
+      "Date → Signature → Body → Heading"
+    ],
+    "correct": 1
+  },
+  {
+    "questionNo": 6,
+    "question": "Which of these is an appropriate title for a notice?",
+    "options": [
+      "My Summer Vacation",
+      "My Favourite Movie",
+      "A Funny Joke",
+      "Annual Sports Day"
+    ],
+    "correct": 3
+  },
+  {
+    "questionNo": 7,
+    "question": "What kind of language should be used in a notice?",
+    "options": [
+      "Informal and casual",
+      "Full of slang words",
+      "Formal and simple",
+      "Long and descriptive"
+    ],
+    "correct": 2
+  },
+  {
+    "questionNo": 8,
+    "question": "If a notice is about a \"Science Exhibition,\" what key detail must it include?",
+    "options": [
+      "The favourite scientist of the teacher",
+      "Date, time, venue, and purpose",
+      "A list of all students in school",
+      "A drawing of a science lab"
+    ],
+    "correct": 1
+  },
+  {
+    "questionNo": 9,
+    "question": "Why should a notice be kept short?",
+    "options": [
+      "To save paper",
+      "To make it easy to read and understand quickly",
+      "Because long notices are boring",
+      "Teachers don’t like reading"
+    ],
+    "correct": 1
+  },
+  {
+    "questionNo": 10,
+    "question": "If a notice is about a lost water bottle, what information must it include?",
+    "options": [
+      "The colour and design of the bottle",
+      "Where and when it was lost",
+      "The owner's phone number",
+      "All of the above"
+    ],
+    "correct": 3
+  }
+]
